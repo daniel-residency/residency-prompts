@@ -1,0 +1,12 @@
+{
+  "name": "residency-skills-tools",
+  "version": "1.0.0",
+  "description": "PDF conversion tool for the design skill",
+  "type": "module",
+  "scripts": {
+    "pdf": "node html-to-pdf.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
